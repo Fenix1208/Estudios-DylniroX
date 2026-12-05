@@ -1,23 +1,24 @@
 {
   "files": {
-    "main.css": "/Estudios-DylniroX/static/css/main.1280be45.css",
-    "main.js": "/Estudios-DylniroX/static/js/main.616e83c8.js",
-    "static/css/548.b2afb2ce.chunk.css": "/Estudios-DylniroX/static/css/548.b2afb2ce.chunk.css",
-    "static/js/548.30559182.chunk.js": "/Estudios-DylniroX/static/js/548.30559182.chunk.js",
+    "main.css": "/Estudios-DylniroX/static/css/main.0238fee8.css",
+    "main.js": "/Estudios-DylniroX/static/js/main.9e4d1151.js",
+    "static/css/548.dd533d65.chunk.css": "/Estudios-DylniroX/static/css/548.dd533d65.chunk.css",
+    "static/js/548.100ee751.chunk.js": "/Estudios-DylniroX/static/js/548.100ee751.chunk.js",
     "static/js/453.5e5b22c8.chunk.js": "/Estudios-DylniroX/static/js/453.5e5b22c8.chunk.js",
     "static/media/CardinalDyXAppDestock.png": "/Estudios-DylniroX/static/media/CardinalDyXAppDestock.5c0ffd7d2491689e4e20.png",
+    "static/media/OTSLegionPromocion.png": "/Estudios-DylniroX/static/media/OTSLegionPromocion.ca8f6b3155c1b381a5e7.png",
     "static/media/PromocionMaya.png": "/Estudios-DylniroX/static/media/PromocionMaya.06289bb154d8ed96fa02.png",
     "static/media/MIUNcon.png": "/Estudios-DylniroX/static/media/MIUNcon.a1f3e351982383ade3f8.png",
     "static/media/ComienzoWEB.png": "/Estudios-DylniroX/static/media/ComienzoWEB.20400f5f9e302e3474f0.png",
     "static/media/LirixMenu1.png": "/Estudios-DylniroX/static/media/LirixMenu1.d65ac4fee155ce931af8.png",
+    "static/media/LunaHarmony2_0.png": "/Estudios-DylniroX/static/media/LunaHarmony2_0.7115147482f621a596d8.png",
     "static/media/Fenix_2.png": "/Estudios-DylniroX/static/media/Fenix_2.86d271053734bb1f6c76.png",
     "static/media/OTSWeb.png": "/Estudios-DylniroX/static/media/OTSWeb.52633bcf3058014b9e3d.png",
     "static/media/LunaHarmonyCardinal.png": "/Estudios-DylniroX/static/media/LunaHarmonyCardinal.46b7199facec1dcacb5d.png",
-    "static/media/LunaHarmony2_0.png": "/Estudios-DylniroX/static/media/LunaHarmony2_0.491037ffca108971bff2.png",
+    "static/media/Quill Note y ThoughtTrail.png": "/Estudios-DylniroX/static/media/Quill Note y ThoughtTrail.0728ccf1409ff1db82a1.png",
     "static/media/QuillNoteComMovil.png": "/Estudios-DylniroX/static/media/QuillNoteComMovil.31ea90374cfa83fa6f6d.png",
     "static/media/OTclasic.png": "/Estudios-DylniroX/static/media/OTclasic.65fb6ec4f002d27acd90.png",
     "static/media/KSWeb.png": "/Estudios-DylniroX/static/media/KSWeb.f27cdd62282b207d2f9d.png",
-    "static/media/Quill Note y ThoughtTrail.png": "/Estudios-DylniroX/static/media/Quill Note y ThoughtTrail.4ff02c8593948160cc01.png",
     "static/media/KIK.png": "/Estudios-DylniroX/static/media/KIK.bc42bfb37a31a9874065.png",
     "static/media/QuillNoteComWindows.png": "/Estudios-DylniroX/static/media/QuillNoteComWindows.667deca1db069a1ee833.png",
     "static/media/LirixPortalWebtwo.png": "/Estudios-DylniroX/static/media/LirixPortalWebtwo.7dc1704ec631881ce1bc.png",
@@ -33,14 +34,14 @@
     "static/media/BAJA_Audio.png": "/Estudios-DylniroX/static/media/BAJA_Audio.b35dad6730253c07c674.png",
     "static/media/OTSprevWEB.png": "/Estudios-DylniroX/static/media/OTSprevWEB.f7f9231f5e4bc7e3b212.png",
     "index.html": "/Estudios-DylniroX/index.html",
-    "main.1280be45.css.map": "/Estudios-DylniroX/static/css/main.1280be45.css.map",
-    "main.616e83c8.js.map": "/Estudios-DylniroX/static/js/main.616e83c8.js.map",
-    "548.b2afb2ce.chunk.css.map": "/Estudios-DylniroX/static/css/548.b2afb2ce.chunk.css.map",
-    "548.30559182.chunk.js.map": "/Estudios-DylniroX/static/js/548.30559182.chunk.js.map",
+    "main.0238fee8.css.map": "/Estudios-DylniroX/static/css/main.0238fee8.css.map",
+    "main.9e4d1151.js.map": "/Estudios-DylniroX/static/js/main.9e4d1151.js.map",
+    "548.dd533d65.chunk.css.map": "/Estudios-DylniroX/static/css/548.dd533d65.chunk.css.map",
+    "548.100ee751.chunk.js.map": "/Estudios-DylniroX/static/js/548.100ee751.chunk.js.map",
     "453.5e5b22c8.chunk.js.map": "/Estudios-DylniroX/static/js/453.5e5b22c8.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1280be45.css",
-    "static/js/main.616e83c8.js"
+    "static/css/main.0238fee8.css",
+    "static/js/main.9e4d1151.js"
   ]
 }
